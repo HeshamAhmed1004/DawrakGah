@@ -1,0 +1,33 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "dawrak-gah",
+          "appId": "1:635683821769:android:051206d7e0ceb31c6ad518",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "dawrak-gah",
+          "configurations": {
+            "android": "1:635683821769:android:051206d7e0ceb31c6ad518",
+            "ios": "1:635683821769:ios:a600cec46c519f966ad518",
+            "macos": "1:635683821769:ios:a600cec46c519f966ad518",
+            "web": "1:635683821769:web:bcd8dbe4e8eecf036ad518",
+            "windows": "1:635683821769:web:c64a47ae17f43b206ad518"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}

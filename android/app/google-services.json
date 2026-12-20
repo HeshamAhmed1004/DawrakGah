@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "635683821769",
+    "project_id": "dawrak-gah",
+    "storage_bucket": "dawrak-gah.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:635683821769:android:051206d7e0ceb31c6ad518",
+        "android_client_info": {
+          "package_name": "com.example.dawrak_gah"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDvDkPleDUUhND1tYAFiW1Q-GH1XvS2C0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
